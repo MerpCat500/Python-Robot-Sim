@@ -1,0 +1,5 @@
+KNOWN ISSUES:
+    Constants are all pm guesses
+    
+OTHER THOUGHTS:
+    Maybe refactor motor to be a motor group and have a variable motor count (instead of in the moi calculation) 

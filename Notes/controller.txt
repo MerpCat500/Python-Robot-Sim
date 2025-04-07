@@ -1,0 +1,2 @@
+Controllers can have custom inits
+The update function must have a Mouse Target and Robot input
